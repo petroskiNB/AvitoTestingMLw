@@ -1,0 +1,9 @@
+/train.csv.gz
+/test.csv.gz
+/sample_submission.csv
+/packed_sample_submission.csv
+/dataset_2749850_3.txt
+/catboost_ranker.cbm
+/submission.csv
+__pycache__/
+.venv/
